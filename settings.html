@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap 6 — Konspekt</title>
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .qaytish {
+        animation: qaytish 2s linear infinite 5s;
+        background-color: transparent;
+        width: 50px;
+        border: none;
+        transition: all 2s linear;
+    }
+    @keyframes qaytish {
+        0% {
+            width: 50px;
+        }
+        25% {
+            width: 150px;
+        }
+        
+        50% {
+            width: 300px;
+        }
+        
+        75% {
+            width: 250px;
+        }
+        100% {
+            width: 50px;
+        }
+    }
+    body {
+        height: 100vh;
+    }
+    section {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        align-content: center;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header class="topbar">
+    <div class="topinner">
+      <a href="Konspekt.html" class="brand" id="brandHomeLink" title="Asosiy sahifaga qaytish">
+        <span class="brandmark">B</span>
+        <span>Bootstrap 6 Konspekt</span>
+      </a>
+      <div class="top-actions">
+        <a style="text-decoration: none; padding: 0 1rem; background: linear-gradient(135deg, #00aaff, #4f46e5); color: white;" href="Konspekt.html" class="toolbtn qaytish" id="quickSearchBtn" type="button"><span style="color: white; font-size: 1.5rem; margin-right: 1.5rem; padding: 0;" class="toolbtn qaytish">⇐</span><span style="font-size: 1.3rem;">Qaytish</span></a>
+      </div>
+    </div>
+  </header>
+  <section>
+    <div style="background-color: white; height: 500px; width: 1000px; border-radius: 3rem; padding: 3rem; align-content: center; justify-content: center;">        
+    </div>
+  </section>
+  <script src="script.js"></script>
+</body>
+</html>
